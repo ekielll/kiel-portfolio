@@ -1,0 +1,51 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="200" cy="200" r="200" fill="url(#gradient)"/>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Head shape -->
+  <ellipse cx="200" cy="180" rx="80" ry="90" fill="#f4d03f"/>
+  
+  <!-- Hair -->
+  <path d="M 120 140 Q 200 100 280 140 Q 260 180 240 200 Q 200 220 160 200 Q 140 180 120 140" fill="#8b4513"/>
+  
+  <!-- Face -->
+  <ellipse cx="200" cy="180" rx="70" ry="80" fill="#f4d03f"/>
+  
+  <!-- Glasses frames -->
+  <ellipse cx="170" cy="170" rx="25" ry="20" fill="none" stroke="#000" stroke-width="3"/>
+  <ellipse cx="230" cy="170" rx="25" ry="20" fill="none" stroke="#000" stroke-width="3"/>
+  <line x1="195" y1="170" x2="205" y2="170" stroke="#000" stroke-width="3"/>
+  
+  <!-- Glasses bridge -->
+  <line x1="195" y1="160" x2="205" y2="160" stroke="#000" stroke-width="2"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="170" cy="170" rx="8" ry="12" fill="#8b4513"/>
+  <ellipse cx="230" cy="170" rx="8" ry="12" fill="#8b4513"/>
+  <ellipse cx="170" cy="168" rx="4" ry="6" fill="#000"/>
+  <ellipse cx="230" cy="168" rx="4" ry="6" fill="#000"/>
+  
+  <!-- Nose -->
+  <ellipse cx="200" cy="185" rx="3" ry="8" fill="#e67e22"/>
+  
+  <!-- Smile -->
+  <path d="M 170 200 Q 200 220 230 200" fill="none" stroke="#e74c3c" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Cheeks -->
+  <circle cx="160" cy="195" r="8" fill="#e74c3c" opacity="0.3"/>
+  <circle cx="240" cy="195" r="8" fill="#e74c3c" opacity="0.3"/>
+  
+  <!-- Neck -->
+  <rect x="180" y="250" width="40" height="30" fill="#f4d03f"/>
+  
+  <!-- Shirt collar -->
+  <path d="M 160 280 L 240 280 L 230 300 L 170 300 Z" fill="#3498db"/>
+</svg> 
