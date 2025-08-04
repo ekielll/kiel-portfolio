@@ -1,5 +1,7 @@
+
 /* Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Satoshi:wght@400;500;700;900&display=swap');
 
 /* Oilvare Base Font - Only for skill icons */
 @font-face {
@@ -11,12 +13,19 @@
 }
 
 /* Base Styles */
+
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Satoshi', 'Poppins', 'Oilvare Base', Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   margin-top: 0;
   padding-top: 0;
+}
+
+/* Keep 'HI, I'M KIEL' heading in Poppins */
+
+#home.section h1 {
+  font-family: 'Poppins', sans-serif !important;
 }
 
 .tracking-massive {
@@ -208,13 +217,13 @@ body {
   position: relative;
   display: flex;
   align-items: center;
-  gap: 5rem;
+  gap: 2rem; /* Reduced gap for slimmer navbar */
 }
 
 .nav-link {
   position: relative;
   transition: all 0.3s ease;
-  padding: 0.25rem 0.75rem;
+  padding: 0.15rem 0.5rem; /* Reduced padding for slimmer navbar */
   color: #ffffff;
 }
 
@@ -262,9 +271,20 @@ body {
 }
 
 /* Home section specific override */
+
 #home.section {
   padding: 0;
-  margin-top: 55px; /* Account for fixed header height */
+  margin-top: 0 !important;
+}
+
+.section.hero-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 0 !important;
+  padding-bottom: 0;
 }
 
 
@@ -340,122 +360,6 @@ body {
   margin-top: 2rem;
 }
 
-/* Tech Stack Animation Banner */
-.banner-container {
-  width: 100%;
-  height: 240px;
-  position: relative;
-}
-
-.scroll-row {
-  height: 120px;
-  display: flex;
-  align-items: center;
-  white-space: nowrap;
-  position: relative;
-  overflow: hidden;
-}
-
-.scroll-content {
-  display: flex;
-  align-items: center;
-  animation-timing-function: linear;
-  animation-iteration-count: infinite;
-}
-
-.row-1 .scroll-content {
-  animation: scrollLeft 30s linear infinite;
-}
-
-.row-2 .scroll-content {
-  animation: scrollRight 30s linear infinite;
-}
-
-.tech-item {
-  display: flex;
-  align-items: center;
-  margin-right: 60px;
-  flex-shrink: 0;
-  gap: 12px;
-}
-
-.tech-icon {
-  width: 40px;
-  height: 40px;
-  flex-shrink: 0;
-  fill: white;
-}
-
-.tech-name {
-  font-family: 'Oilvare Base', 'Poppins', sans-serif;
-  font-size: 32px;
-  font-weight: 700;
-  color: transparent;
-  -webkit-text-stroke: 1px white;
-  white-space: nowrap;
-  letter-spacing: 0.2px;
-  text-transform: capitalize;
-}
-
-@keyframes scrollLeft {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-@keyframes scrollRight {
-  0% {
-    transform: translateX(-50%);
-  }
-  100% {
-    transform: translateX(0);
-  }
-}
-
-/* Remove the problematic ::after pseudo-element */
-
-/* Responsive Design */
-@media (max-width: 768px) {
-  .nav-link::after {
-    bottom: -3px;
-    height: 1px;
-  }
-  
-  .nav-container {
-    gap: 2rem;
-  }
-  
-  .banner-container {
-    height: 180px;
-  }
-  
-  .scroll-row {
-    height: 80px;
-  }
-  
-  .tech-item {
-    margin-right: 40px;
-    gap: 10px;
-  }
-  
-  .tech-icon {
-    width: 32px;
-    height: 32px;
-    fill: white;
-  }
-  
-  .tech-name {
-    font-family: 'Oilvare Base', 'Poppins', sans-serif;
-    font-size: 24px;
-    font-weight: 700;
-    -webkit-text-stroke: 1px white;
-    letter-spacing: 0.2px;
-    text-transform: capitalize;
-  }
-}
 
 @media (min-width: 1024px) {
   .nav-container {
